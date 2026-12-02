@@ -4,7 +4,7 @@
 <filter id="s" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#141414" flood-opacity=".10"/></filter></defs>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="#FBFAF7"/><rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#g)"/>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="358" rx="4" fill="#2F9E44"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="358" rx="20"/></clipPath><rect x="1" y="1" width="8" height="358" fill="#2F9E44" clip-path="url(#fr)"/>
 <text x="52" y="61" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#237A34">RESEARCH · 석사 학위논문 · HCI INTERNATIONAL 2026</text>
 <text x="50" y="107" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="29.0" font-weight="800" letter-spacing="-1" fill="#141414">서울시 공원 접근성의 공간 불평등</text>
 <text x="52" y="156" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">같은 서울이라도 동네 단위로 보면</text><text x="52" y="179" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">공원 접근성 격차가 훨씬 크게 드러납니다</text>
